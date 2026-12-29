@@ -50,7 +50,7 @@
 [![Security+](https://img.shields.io/badge/CompTIA-Security%2B-red?style=flat-square)](https://www.credly.com/)
 [![Network+](https://img.shields.io/badge/CompTIA-Network%2B-red?style=flat-square)](https://www.credly.com/)
 [![AZ-900](https://img.shields.io/badge/Microsoft-AZ--900-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/)
-[![Okta OCP](https://img.shields.io/badge/Okta-Certified_Professional-007DC1?style=flat-square)](https://www.okta.com/)
+[![Okta OCP](https://img.shields.io/badge/Okta-Certified_Professional-6E3FC9?style=flat-square)](https://www.okta.com/)
 
 ---
 
